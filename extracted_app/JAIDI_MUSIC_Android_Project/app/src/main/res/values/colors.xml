@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jaidi_bg">#0B1026</color>
+    <color name="jaidi_card">#121A35</color>
+    <color name="jaidi_cyan">#00D2FF</color>
+    <color name="jaidi_white">#FFFFFF</color>
+    <color name="jaidi_muted">#8892B0</color>
+</resources>

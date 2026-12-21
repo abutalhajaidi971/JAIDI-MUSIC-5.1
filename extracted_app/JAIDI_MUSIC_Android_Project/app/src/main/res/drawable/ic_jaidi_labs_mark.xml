@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="32dp"
+    android:viewportWidth="88"
+    android:viewportHeight="64">
+    <!-- Stylized geometric white J -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,10 H40 V19 H31 V40 C31,49 25,54 16,54 C11,54 7,52 4,49 L9,41 C11,43 13,44 16,44 C19,44 21,42 21,38 V19 H14 Z" />
+    <!-- Subtle diagonal divider accent -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.35"
+        android:pathData="M45,10 H48 L41,54 H38 Z" />
+    <!-- Stylized geometric white L -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M53,10 H63 V44 H84 V54 H53 Z" />
+</vector>

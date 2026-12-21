@@ -1,0 +1,20 @@
+name: Build APK
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v3
+      - name: Build Debug APK
+        run: |
+          cd extracted_app/JAIDI_MUSIC_Android_Project
+          gradle assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JAIDI-MUSIC-APK
+          path: extracted_app/JAIDI_MUSIC_Android_Project/app/build/outputs/apk/debug/*.apk
